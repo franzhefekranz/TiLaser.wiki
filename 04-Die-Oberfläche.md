@@ -13,6 +13,9 @@
 | **Auftragsleiste** (rechts unten) | Status, Position, Rahmen, Start, Pause, Stopp, Ursprung, Nur Auswahl, Fortsetzen |
 | **Statusleiste** (unten) | Mausposition in mm, Auftragsgröße, geschätzte Dauer, Zeilenzahl |
 
+Die Werkzeugleisten zeigen Symbole. Zeigt man mit der Maus darauf, erscheinen Name und Tastenkürzel; die
+Menüs verwenden dieselben Symbole.
+
 ![Werkzeugleiste](images/02_werkzeugleiste.png)
 
 ![Objektleiste](images/03_objektleiste.png)
