@@ -1,0 +1,63 @@
+# 11. Maschine einrichten und verbinden
+
+### Maschineneinstellungen
+
+![Maschineneinstellungen](images/20_maschine.png)
+
+*Maschine → Maschineneinstellungen*:
+
+| Einstellung | Beschreibung |
+|---|---|
+| Maschinenvorlage | Fertige Profile, z. B. „AlgoLaser DIY KIT MK2 (20 W)“ |
+| Firmware / Dialekt | GRBL 1.1/FluidNC, Marlin, Smoothieware, Generisch. *Standardwerte übernehmen* setzt die passenden Werte |
+| S-Wert bei 100 % | GRBL: Wert von `$30` (meist 1000), Marlin: 255, Smoothieware: 1 |
+| Laser-Ein-Befehl | M4 (dynamische Leistung, GRBL, empfohlen) oder M3 (konstant) |
+| Inline-Leistung | S-Wert direkt in jeder G1-Zeile (GRBL, Smoothieware) |
+| G0 mit Vorschub | Für Marlin |
+| Eilgang | Geschwindigkeit der Leerfahrten |
+| Arbeitsbereich | Breite und Tiefe in mm (GRBL: `$130`/`$131`) |
+| Rahmen: Leistung / Geschwindigkeit | 0 % = Laser beim Rahmen aus; bis 20 % für einen sichtbaren Punkt |
+| Rotationsachse | siehe [Kapitel 15](15-Rotationsachse) |
+| Air Assist an/aus | Standard M8/M9 |
+| G-Code Anfang/Ende | Wird jedem Auftrag voran- bzw. nachgestellt |
+
+### Verbindung
+
+![Verbindung](images/12_verbindung.png)
+
+| Art | Einstellungen |
+|---|---|
+| **USB / Seriell** | Port (↻ aktualisiert die Liste), Baudrate (meist 115200) |
+| **Netzwerk (TCP/Telnet)** | IP-Adresse und Port (meist 23) – für ESP32-Steuerungen mit FluidNC oder grblHAL |
+
+Beim Verbinden wartet TiLaser kurz auf die Begrüßung der Steuerung und erkennt **GRBL/FluidNC, Marlin und
+Smoothieware** selbst. Weicht die erkannte Firmware vom Profil ab, fragt TiLaser, ob umgestellt werden soll.
+Bei GRBL liest TiLaser `$30` (Maximalleistung) aus und warnt bei `$32=0` (Lasermodus aus).
+
+Im Tab *Verbindung* liegen außerdem:
+
+| Schaltfläche | GRBL | Marlin u. a. |
+|---|---|---|
+| Referenzfahrt | `$H` | `G28 X Y` |
+| Entsperren (nach Alarm) | `$X` | `M999` |
+| Nullpunkt hier | `G10 L20 P1 X0 Y0` | `G92 X0 Y0` |
+| Zu 0/0 fahren | `G0 X0 Y0` | `G0 X0 Y0` |
+
+### Bewegen
+
+![Bewegen](images/13_bewegen.png)
+
+- **Relativ:** acht Richtungstasten und ⌂ (Referenzfahrt), Schrittweite 0,1–100 mm, Vorschub.
+- **Absolut:** X/Y in Werkstückkoordinaten eingeben und *Fahren* klicken (oder Enter). *Aktuelle Position
+  übernehmen* füllt die Felder mit der momentanen Kopfposition. Bei Zielen außerhalb des Arbeitsbereichs
+  fragt TiLaser nach. Der Laser ist beim Fahren aus.
+
+### Konsole
+
+![Konsole](images/14_konsole.png)
+
+Zeigt alle Meldungen der Steuerung (`<<`) und gesendeten Befehle (`>>`). Unten können eigene Befehle
+eingegeben werden, z. B. `$$` (GRBL-Einstellungen anzeigen), `$I` (Version) oder `?` (Status).
+
+---
+← [10. Material-Presets und Materialtest](10-Material-Presets-und-Materialtest) · [Übersicht](Home) · [12. Lasern: Rahmen, Start, Pause, Stopp, Fortsetzen](12-Lasern-Rahmen-Start-Pause-Stopp-Fortsetzen) →

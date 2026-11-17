@@ -1,0 +1,35 @@
+# 8. Nesting – Teile automatisch anordnen
+
+Nesting ordnet die ausgewählten Teile platzsparend auf einer rechteckigen Grundfläche an und hält dabei
+einen **Mindestabstand** ein. Das spart Material, z. B. beim Ausschneiden vieler Gehäuseteile aus einer
+Sperrholzplatte.
+
+1. Die Teile auswählen (Strg+A für alle).
+2. *Anordnen → Nesting* (Strg+Shift+N).
+3. Einstellungen wählen und mit OK starten.
+
+![Nesting-Dialog](images/27_nesting_dialog.png)
+
+| Einstellung | Beschreibung |
+|---|---|
+| **Grundfläche** | *Arbeitsbereich* (ganzes Bett), *Eigene Maße* (X/Y der linken unteren Ecke, Breite, Höhe) oder *Größtes ausgewähltes Objekt* – dann dient z. B. ein gezeichnetes Rechteck in Plattengröße als Grundfläche und wird selbst nicht verschoben |
+| **Mindestabstand** | Kleinster Abstand zwischen zwei Teilen in mm. Mindestens die Schnittbreite plus etwas Reserve, für Sperrholz z. B. 2–3 mm |
+| **Randabstand** | Abstand zum Rand der Grundfläche |
+| **Drehungen** | Keine, 0°/180°, 90°-Schritte, 45°-Schritte, 15°-Schritte. Bei sichtbarer Holzmaserung „Keine“ oder „0°/180°“ wählen |
+| **Kopien je Objekt** | Legt Kopien an, so viele auf die Fläche passen (bis zur angegebenen Anzahl) |
+| **In Löcher setzen** | Kleine Teile dürfen in Ausschnitte größerer Teile gelegt werden |
+| **Gründlich** | Probiert 9 Kombinationen aus Sortierung und Platzierungsregel und nimmt die beste – langsamer, meist dichter |
+| **Rahmen einzeichnen** | Zeichnet die Grundfläche als graues Rechteck auf einer Ebene ohne Ausgabe ein |
+
+![Nesting-Ergebnis](images/29_nesting_ergebnis.png)
+
+Nach dem Anordnen meldet TiLaser, wie viele Teile platziert wurden und wie viel der Fläche belegt ist.
+**Teile, die nicht passen**, bleiben an ihrem Platz und sind danach ausgewählt. Mit Strg+Z wird das
+Nesting vollständig rückgängig gemacht.
+
+**Genauigkeit:** Die Teile werden für die Berechnung in ein feines Raster (etwa 0,25–1 mm, abhängig von der
+Größe der Grundfläche) umgerechnet. Das Raster ist bewusst großzügig: Der Mindestabstand wird immer
+eingehalten, die Teile liegen dafür eventuell einen Bruchteil eines Millimeters weiter auseinander als nötig.
+
+---
+← [7. Zeichnen, Formen und Text](07-Zeichnen-Formen-und-Text) · [Übersicht](Home) · [9. Ebenen und Laserparameter](09-Ebenen-und-Laserparameter) →

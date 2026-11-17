@@ -1,0 +1,11 @@
+# 19. Speicherorte und portable Version
+
+| Inhalt | Ort |
+|---|---|
+| Maschinenprofil, eigene Presets | Windows: `%USERPROFILE%\.tilaser`, Linux/macOS: `~/.tilaser` |
+| Portable Version | Unterordner `daten` neben `TiLaser.exe` (aktiv, solange `portable.txt` existiert) |
+| Eigener Ordner | Umgebungsvariable `TILASER_HOME` |
+| Projekte | Beliebig, Dateiendung `.tlp` |
+
+---
+← [18. Fehlerbehebung](18-Fehlerbehebung) · [Übersicht](Home)

@@ -1,0 +1,58 @@
+# 9. Ebenen und Laserparameter
+
+![Ebenen](images/05_ebenen.png)
+
+Jede Ebene ist ein Arbeitsgang mit eigenen Parametern. Die **Reihenfolge** in der Liste ist die
+Bearbeitungsreihenfolge (▲/▼). Gravuren werden automatisch vor Schnitte gesetzt – **Schneiden gehört nach
+unten**, damit Teile erst herausfallen, wenn alles darauf fertig ist.
+
+Das **Häkchen** vor einer Ebene bestimmt, ob sie ausgegeben wird. Ausgeschaltete Ebenen werden blass
+dargestellt.
+
+### Modi
+
+| Modus | Wirkung |
+|---|---|
+| **Schneiden / Linie** | Der Laser fährt die Konturen ab (Schneiden oder Ritzen) |
+| **Füllen (Schraffur)** | Geschlossene Flächen werden zeilenweise graviert (Löcher bleiben frei) |
+| **Rasterbild** | Bilder werden pixelweise graviert |
+
+### Parameter
+
+| Parameter | Modi | Beschreibung |
+|---|---|---|
+| Leistung max | alle | Laserleistung in % |
+| Leistung min | Raster (Graustufen) | Leistung für helle Bildbereiche |
+| Geschwindigkeit | alle | mm/min |
+| Durchgänge | alle | Wie oft der Arbeitsgang wiederholt wird |
+| Zeilenabstand | Füllen, Raster | 0,1 mm ≈ 254 DPI; kleiner = dichter und langsamer |
+| Winkel, Kreuzschraffur | Füllen | Richtung der Schraffur; zweite Schraffur um 90° gedreht |
+| Bildmodus | Raster | Floyd-Steinberg, Jarvis, Stucki, Atkinson (Dithering), Schwellwert, Graustufen |
+| Schwellwert, Invertieren | Raster | |
+| Helligkeit, Kontrast, Gamma | Raster | Bild vor dem Gravieren anpassen |
+| Overscan | Raster | Anlaufweg vor/nach jeder Zeile gegen dunkle Ränder |
+| Bidirektional | Füllen, Raster | Hin und zurück gravieren (schneller) |
+| Innen vor außen | Schneiden | Löcher vor der Außenkontur schneiden, damit sich Teile nicht vorher lösen |
+| **Kerf-Ausgleich** | Schneiden | Schnittbreite in mm. Außenkonturen werden um die Hälfte nach außen, Löcher nach innen versetzt – die Teile werden maßhaltig. Wichtig für Steck- und Presspassungen. |
+| **Haltestege** | Schneiden | Anzahl Stege je Kontur und Stegbreite. Die Teile bleiben im Material hängen und fallen nicht durch den Wabentisch. Optional nur an Außenkonturen. |
+| Z-Schritt je Durchgang | alle | Fokus nach jedem Durchgang absenken (nur mit motorisierter Z-Achse) |
+| Air Assist | alle | Sendet M8/M9 (Druckluft ein/aus) |
+
+![Raster-Ebene](images/06_ebene_raster.png)
+
+Die Vorschau eines Bildes auf der Arbeitsfläche zeigt bereits das Ergebnis des gewählten Bildmodus.
+
+### Unterebenen
+
+Mit **+** neben *Arbeitsgang* erhält eine Ebene weitere Arbeitsgänge auf **derselben Geometrie**, jeweils mit
+eigenen Parametern – z. B. erst die Fläche gravieren, dann die Kontur ausschneiden. Über die Auswahl
+*Arbeitsgang* wird zwischen Haupt- und Unterebenen gewechselt; **−** entfernt die gewählte Unterebene.
+
+### Kerf ermitteln
+
+1. Ein Quadrat von genau 20 × 20 mm zeichnen und mit Kerf 0 ausschneiden.
+2. Das Teil mit dem Messschieber messen, z. B. 19,82 mm.
+3. Kerf = 20 − 19,82 = **0,18 mm** in die Schneid-Ebene eintragen.
+
+---
+← [8. Nesting – Teile automatisch anordnen](08-Nesting-Teile-automatisch-anordnen) · [Übersicht](Home) · [10. Material-Presets und Materialtest](10-Material-Presets-und-Materialtest) →

@@ -1,0 +1,65 @@
+# 6. Objekte bearbeiten
+
+### Auswahl, Anfasser und Objektleiste
+
+![Auswahl mit Anfassern](images/07_auswahl_anfasser.png)
+
+Um die Auswahl erscheint ein gestrichelter Rahmen mit Anfassern:
+
+- **Ecken ziehen:** proportional skalieren (die gegenüberliegende Ecke bleibt stehen).
+- **Runder Anfasser oben ziehen:** drehen um die Mitte der Auswahl; mit **Shift** in 15°-Schritten.
+
+In der **Objektleiste** lassen sich Werte exakt eingeben: X/Y (Mittelpunkt), Breite, Höhe (proportional),
+Skalierung in %, Drehung, Spiegeln und die Ebene.
+
+### Rückgängig, Kopieren, Einfügen
+
+| Funktion | Kürzel |
+|---|---|
+| Rückgängig / Wiederholen | Strg+Z / Strg+Y (oder Strg+Shift+Z) |
+| Ausschneiden / Kopieren / Einfügen | Strg+X / Strg+C / Strg+V (um 10 mm versetzt) |
+| An Originalposition einfügen | Strg+Shift+V |
+| Duplizieren | Strg+D |
+
+Im Menü *Bearbeiten* steht jeweils, was rückgängig gemacht wird. Es werden bis zu 60 Schritte gespeichert.
+
+### Anordnen
+
+Menü **Anordnen**:
+
+| Funktion | Beschreibung |
+|---|---|
+| Ausrichten | Links, horizontal mittig, rechts, oben, vertikal mittig, unten – bezogen auf die Gesamtauswahl (mind. 2 Objekte) |
+| Verteilen | Horizontal oder vertikal mit gleichen Abständen zwischen den Objekten (mind. 3 Objekte) |
+| Spiegeln | Horizontal oder vertikal um die Mitte der Auswahl |
+| 90° drehen | Strg+L (links) / Strg+R (rechts) |
+| Array erstellen | Strg+Shift+A, siehe unten |
+| Nesting | Strg+Shift+N, siehe [Kapitel 8](08-Nesting-Teile-automatisch-anordnen) |
+| Zentrieren / An 0/0 | Auswahl in die Mitte des Arbeitsbereichs bzw. an den Nullpunkt schieben |
+
+**Am Raster fangen:** *Ansicht → Am Raster fangen* (Strg+Shift+F). Beim Verschieben rastet die linke untere
+Objektecke auf das Raster ein. Rastermaß unter *Ansicht → Rastermaß* (0,5 / 1 / 5 / 10 mm).
+Beim Zeichnen rasten auch die Punkte ein.
+
+### Array
+
+![Array](images/23_array.png)
+
+- **Raster:** Spalten × Zeilen mit Abstand X/Y. *Abstand zwischen den Objekten* = Lücke, *Rastermaß* =
+  Mitte-zu-Mitte-Abstand. Zeilen werden nach unten angelegt.
+- **Kreis:** Anzahl (inklusive Original), Mittelpunkt, Gesamtwinkel (360° = voller Kreis) und ob die Kopien
+  mitgedreht werden.
+
+### Gruppieren und Ebene zuweisen
+
+![Kontextmenü](images/09_kontextmenue.png)
+
+- **Gruppieren** (Strg+G): Mehrere Vektorobjekte werden zu einem Objekt.
+- **Gruppierung aufheben** (Strg+Shift+G): Ein Objekt zerfällt in seine Teile. Eine Außenkontur bleibt dabei
+  mit ihren Löchern zusammen (ein „O“ oder eine Platte mit Bohrungen). Nochmals aufheben zerlegt so ein Teil
+  in einzelne Konturen.
+- **Ebene zuweisen** (Rechtsklick oder *Bearbeiten*): ordnet die Auswahl einer anderen Ebene zu – auch einer
+  **neuen Ebene** mit frei wählbarer Farbe. So lassen sich einzelne Teile z. B. gravieren statt schneiden.
+
+---
+← [5. Dateien öffnen, importieren und exportieren](05-Dateien-öffnen-importieren-und-exportieren) · [Übersicht](Home) · [7. Zeichnen, Formen und Text](07-Zeichnen-Formen-und-Text) →
