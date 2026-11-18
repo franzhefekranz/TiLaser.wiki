@@ -20,3 +20,4 @@
 18. [Fehlerbehebung](18-Fehlerbehebung)
 19. [Speicherorte und portable Version](19-Speicherorte-und-portable-Version)
 20. [Lizenz und Markenhinweis](20-Lizenz-und-Markenhinweis)
+21. [Sprache und Übersetzungen](21-Sprache-und-Übersetzungen)

@@ -29,5 +29,6 @@ vom ersten Start bis zum fertigen Werkstück.
 - [18. Fehlerbehebung](18-Fehlerbehebung)
 - [19. Speicherorte und portable Version](19-Speicherorte-und-portable-Version)
 - [20. Lizenz und Markenhinweis](20-Lizenz-und-Markenhinweis)
+- [21. Sprache und Übersetzungen](21-Sprache-und-Übersetzungen)
 
 Die Anleitung gibt es auch als [PDF](https://github.com/franzhefekranz/TiLaser/raw/main/docs/TiLaser-Bedienungsanleitung.pdf) und im Repository unter [docs/Bedienungsanleitung.md](https://github.com/franzhefekranz/TiLaser/blob/main/docs/Bedienungsanleitung.md).

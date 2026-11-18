@@ -5,4 +5,4 @@ TiLaser ist freie Software unter der GNU General Public License Version 3. Die v
 LightBurn ist eine Marke der LightBurn Software LLC. TiLaser ist ein unabhängiges Projekt und steht in keiner Verbindung zu LightBurn Software; es wird von ihr weder unterstützt noch geprüft. Die Unterstützung von `.lbrn2`- und `.lbrn`-Dateien dient allein dem Datenaustausch; TiLaser enthält keinen Code von LightBurn. Alle anderen genannten Produktnamen (z. B. AlgoLaser, GRBL, Inkscape) sind Marken ihrer jeweiligen Inhaber.
 
 ---
-← [19. Speicherorte und portable Version](19-Speicherorte-und-portable-Version) · [Übersicht](Home)
+← [19. Speicherorte und portable Version](19-Speicherorte-und-portable-Version) · [Übersicht](Home) · [21. Sprache und Übersetzungen](21-Sprache-und-Übersetzungen) →
