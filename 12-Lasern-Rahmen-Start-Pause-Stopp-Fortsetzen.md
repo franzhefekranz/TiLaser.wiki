@@ -52,5 +52,23 @@ links und die Bedienung rechts; dort gilt außerdem **Leertaste** = Pause/Fortse
 > Firewall beim ersten Start, ob TiLaser im privaten Netz erreichbar sein darf – das mit *Zulassen*
 > bestätigen. Auch mit Weboberfläche gilt: den Laser nie unbeaufsichtigt lassen.
 
+### Auftragsprotokoll
+
+*Maschine → Auftragsprotokoll…* zeigt alle Aufträge: Start, Dauer, Ergebnis (fertig, gestoppt, Alarm …),
+Art (Auftrag oder Testmuster), Projektdatei, Ebenen mit Leistung und Geschwindigkeit, ob über die
+Weboberfläche gestartet wurde, ein Flammenalarm und die Kosten. Darunter stehen die Summen.
+
+Für die **Kosten** drei Werte eintragen (0 = nicht berechnen):
+
+- *Stundensatz* – z. B. Abnutzung der Laserdiode und Maschine oder die eigene Arbeitszeit
+- *Leistungsaufnahme* – Laser, Absaugung und Luftpumpe zusammen in Watt
+- *Strompreis* je kWh
+
+Kosten = Laufzeit × Stundensatz + Laufzeit × Leistungsaufnahme × Strompreis (Pausen zählen nicht mit).
+Das Protokoll ist die Datei `auftraege.csv` im Einstellungsordner (siehe Kapitel 19), mit Semikolon
+getrennt, so dass Excel und LibreOffice sie direkt öffnen. *Als CSV speichern…* legt eine Kopie ab,
+*Protokoll leeren…* löscht alle Einträge. Rahmenfahrten werden nicht protokolliert; das Protokollieren
+lässt sich im selben Dialog ausschalten.
+
 ---
 ← [11. Maschine einrichten und verbinden](11-Maschine-einrichten-und-verbinden) · [Übersicht](Home) · [13. Vorschau und Simulation](13-Vorschau-und-Simulation) →

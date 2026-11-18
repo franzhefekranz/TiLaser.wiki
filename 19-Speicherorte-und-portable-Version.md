@@ -4,6 +4,7 @@
 |---|---|
 | Maschinenprofil, eigene Presets | Windows: `%USERPROFILE%\.tilaser`, Linux/macOS: `~/.tilaser` |
 | Portable Version | Unterordner `daten` neben `TiLaser.exe` (aktiv, solange `portable.txt` existiert) |
+| Auftragsprotokoll | `auftraege.csv` im selben Ordner wie das Maschinenprofil |
 | Eigener Ordner | Umgebungsvariable `TILASER_HOME` |
 | Projekte | Beliebig, Dateiendung `.tlp` |
 
