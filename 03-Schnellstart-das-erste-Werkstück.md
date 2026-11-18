@@ -13,7 +13,7 @@
 6. **Vorschau prüfen:** *Ansicht → Werkzeugweg-Vorschau* (Strg+P) zeigt, was der Laser fährt, und schätzt die Dauer.
 7. **Rahmen fahren:** In der Auftragsleiste *Rahmen* – der Laserkopf fährt den Umriss des Auftrags ab.
    So lässt sich das Material ausrichten.
-8. **Starten:** *▶ Start*. Die Sicherheitsabfrage bestätigen. Fortschritt und Laufzeit stehen in der Auftragsleiste.
+8. **Starten:** *▶ Start*. Die Sicherheitsabfrage bestätigen. Fortschritt, Laufzeit, erwartete Gesamtzeit und Restzeit stehen in der Auftragsleiste.
 
 ---
 ← [2. Installation](02-Installation) · [Übersicht](Home) · [4. Die Oberfläche](04-Die-Oberfläche) →
