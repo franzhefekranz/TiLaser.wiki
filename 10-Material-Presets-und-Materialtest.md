@@ -30,5 +30,25 @@ Der Tooltip eines Presets zeigt Material und Herkunft der Werte. Eigene Presets 
 Schaltflächen: **Vorschau** (Werkzeugweg auf der Arbeitsfläche), **Exportieren…** (G-Code-Datei) und
 **An Laser senden**.
 
+### Fokustest
+
+*Werkzeuge → Fokustest…* findet den besten Abstand zwischen Laser und Material:
+
+- **Ohne Z-Achse – Rampe** (für den AlgoLaser und die meisten Diodenlaser): TiLaser lasert eine lange Linie
+  mit Skala. Dafür ein Brett so schräg legen, dass ein Ende etwa 10 mm höher liegt, und auf die Mitte
+  fokussieren. Nach dem Lasern die **dünnste Stelle** der Linie suchen und an der Skala ablesen; dort stimmt
+  der Abstand. Den Fokus danach auf diese Höhe einstellen.
+- **Mit Z-Achse:** mehrere beschriftete Linien, jede mit einem anderen Z-Versatz (z. B. −2 bis +2 mm). Die
+  schärfste Linie zeigt den besten Versatz.
+
+### Zeilenabstandstest
+
+*Werkzeuge → Zeilenabstandstest…* graviert gefüllte Quadrate mit steigendem Zeilenabstand (z. B. 0,05–0,30 mm)
+und schreibt den Wert darunter. Das Feld, in dem die Linien gerade zu einer gleichmäßigen Fläche verschmelzen,
+ist der passende Zeilenabstand für dieses Material und diesen Fokus – kleiner bringt nur mehr Laufzeit.
+
+Beide Tests bieten wie der Materialtest **Vorschau**, **Exportieren…** und **An Laser senden**, zusätzlich
+**Ins Projekt** (Test als normale Objekte einfügen, z. B. um ihn zu verschieben).
+
 ---
 ← [9. Ebenen und Laserparameter](09-Ebenen-und-Laserparameter) · [Übersicht](Home) · [11. Maschine einrichten und verbinden](11-Maschine-einrichten-und-verbinden) →

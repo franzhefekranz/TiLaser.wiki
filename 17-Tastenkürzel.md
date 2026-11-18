@@ -13,12 +13,14 @@
 | Strg+0 | Alles zeigen | | Strg+L / Strg+R | 90° links / rechts drehen |
 | Strg+Shift+F | Am Raster fangen | | Strg+Shift+A | Array |
 | F5 | Kamerabild aktualisieren | | Strg+Shift+N | Nesting |
-| Strg+Shift+K | Live-Kamera | | | |
+| Strg+Shift+K | Live-Kamera | | Strg+Shift+Q | QR-Code / Barcode einfügen |
+| Strg+Bild↑ / Strg+Bild↓ | Früher / später schneiden | | Strg+Shift+Bild↑ / ↓ | Zuerst / zuletzt schneiden |
 | V R E P L N | Zeichenwerkzeuge | | Strg+Shift+←/→/↑/↓ | Links/rechts/oben/unten ausrichten |
 | Esc | Zurück zum Auswählen | | Strg+Shift+U / D / I | Vereinigen / Abziehen / Schnittmenge |
 | Alt+T | Bild nachzeichnen | | Alt+O / Alt+J | Offset / Pfade verbinden |
 
-Im Knotenmodus: Entf, C, L, S, B (siehe [Knotenbearbeitung](07-Zeichnen-Formen-und-Text#knotenbearbeitung)).
+Im Knotenmodus: Entf, C, L, S, B, A (siehe [Knotenbearbeitung](07-Zeichnen-Formen-und-Text#knotenbearbeitung)). Makros können eigene
+Tastenkürzel bekommen.
 
 ---
 ← [16. Einrichtung AlgoLaser DIY KIT MK2 (20 W)](16-Einrichtung-AlgoLaser-DIY-KIT-MK2-20-W) · [Übersicht](Home) · [18. Fehlerbehebung](18-Fehlerbehebung) →

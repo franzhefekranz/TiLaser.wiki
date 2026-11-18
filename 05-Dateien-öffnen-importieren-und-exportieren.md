@@ -4,6 +4,8 @@
 
 *Datei → Projekt speichern* (Strg+S) legt eine `.tlp`-Datei an. Sie enthält alle Objekte, Ebenen mit
 Parametern und eingebettete Bilder. Kurven bleiben als echte Kurven gespeichert.
+*Datei → Auswahl als Projekt speichern…* (auch im Rechtsklick-Menü) speichert nur die ausgewählten Objekte
+mit ihren Ebenen als eigene `.tlp`-Datei, in derselben Lage.
 
 ### LightBurn-Projekte
 
