@@ -8,4 +8,4 @@
 | Projekte | Beliebig, Dateiendung `.tlp` |
 
 ---
-← [18. Fehlerbehebung](18-Fehlerbehebung) · [Übersicht](Home)
+← [18. Fehlerbehebung](18-Fehlerbehebung) · [Übersicht](Home) · [20. Lizenz und Markenhinweis](20-Lizenz-und-Markenhinweis) →
