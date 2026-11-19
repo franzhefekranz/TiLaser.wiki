@@ -18,7 +18,7 @@
 | V R E P L N | Zeichenwerkzeuge | | Strg+Shift+←/→/↑/↓ | Links/rechts/oben/unten ausrichten |
 | Esc | Zurück zum Auswählen | | Strg+Shift+U / D / I | Vereinigen / Abziehen / Schnittmenge |
 | Alt+T | Bild nachzeichnen | | Alt+O / Alt+J | Offset / Pfade verbinden |
-| Strg+Shift+B | Box-Generator | | | |
+| Strg+Shift+B | Box-Generator | | Alt+K | Kanten aneinanderlegen |
 
 Im Knotenmodus: Entf, C, L, S, B, A (siehe [Knotenbearbeitung](07-Zeichnen-Formen-und-Text#knotenbearbeitung)). Makros können eigene
 Tastenkürzel bekommen.

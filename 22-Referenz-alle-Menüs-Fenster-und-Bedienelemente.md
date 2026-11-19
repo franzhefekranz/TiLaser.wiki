@@ -54,6 +54,7 @@ dorthin. In TiLaser öffnet **F1** genau den passenden Abschnitt (siehe [Hilfe i
 | Vertikal mittig ausrichten | | Mittelpunkte auf eine waagerechte Linie |
 | Unten ausrichten | Strg+Umschalt+↓ | Untere Kanten bündig |
 | Horizontal verteilen (gleiche Abstände) | | Mindestens 3 Objekte mit gleichen Lücken nebeneinander |
+| Kanten aneinanderlegen | Alt+K | Erst die Kante des zu bewegenden Teils anklicken, dann die Zielkante – das Teil wird gedreht und bündig angelegt ([Kanten aneinanderlegen](06-Objekte-bearbeiten#kanten-aneinanderlegen)) |
 | Vertikal verteilen (gleiche Abstände) | | Mindestens 3 Objekte mit gleichen Lücken übereinander |
 | Horizontal spiegeln | | An der senkrechten Mittellinie der Auswahl spiegeln |
 | Vertikal spiegeln | | An der waagerechten Mittellinie spiegeln |

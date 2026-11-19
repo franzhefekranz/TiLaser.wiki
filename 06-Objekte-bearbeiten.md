@@ -50,6 +50,28 @@ Die Ebenen-Reihenfolge gilt in beiden Fällen weiterhin zuerst.
 Objektecke auf das Raster ein. Rastermaß unter *Ansicht → Rastermaß* (0,5 / 1 / 5 / 10 mm).
 Beim Zeichnen rasten auch die Punkte ein.
 
+<!-- hilfe: kanten-anlegen -->
+### Kanten aneinanderlegen
+
+Legt ein Teil mit einer seiner geraden Kanten bündig an die Kante eines anderen Teils – passend gedreht,
+ohne Überlappung. Praktisch vor dem [Verzinken](07-Zeichnen-Formen-und-Text#fingerzinken-an-kante) oder um Teile ohne Lücke
+aneinanderzusetzen.
+
+1. *Anordnen → Kanten aneinanderlegen* (Alt+K). Die Statuszeile zeigt, was zu tun ist.
+2. Mit der Maus über eine Kante des Teils fahren, das **bewegt** werden soll – die Kante wird orange
+   hervorgehoben – und klicken. Sie bleibt blau markiert.
+3. Die **Zielkante** am anderen Teil anklicken. Das erste Teil wird gedreht und verschoben, so dass die beiden
+   Kanten genau aufeinanderliegen und die Teile nebeneinander liegen.
+
+| Beim zweiten Klick | Ausrichtung entlang der Kante |
+|---|---|
+| ohne Taste | Mitten bündig |
+| mit Umschalt | links bzw. unten bündig |
+| mit Strg | rechts bzw. oben bündig |
+
+Als Kante zählt das ganze gerade Stück, auch wenn es aus mehreren Punkten besteht. Bei Kurven wird nur das
+kleine Stück unter der Maus genommen. Esc bricht ab, Strg+Z macht das Anlegen rückgängig.
+
 <!-- hilfe: array -->
 ### Array
 
