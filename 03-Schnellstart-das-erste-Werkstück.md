@@ -16,4 +16,8 @@
 8. **Starten:** *▶ Start*. Die Sicherheitsabfrage bestätigen. Fortschritt, Laufzeit, erwartete Gesamtzeit und Restzeit stehen in der Auftragsleiste.
 
 ---
+
+<!-- hilfe: oberflaeche -->
+
+---
 ← [2. Installation](02-Installation) · [Übersicht](Home) · [4. Die Oberfläche](04-Die-Oberfläche) →

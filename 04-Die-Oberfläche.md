@@ -13,6 +13,8 @@
 | **Auftragsleiste** (rechts unten) | Status, Position, Rahmen, Start, Pause, Stopp, Ursprung, Nur Auswahl, Fortsetzen, Gummiband |
 | **Statusleiste** (unten) | Mausposition in mm, Auftragsgröße, geschätzte Dauer, Zeilenzahl |
 
+**Hilfe:** *Hilfe → Bedienungsanleitung* oder **F1** öffnet diese Anleitung im Programm – F1 springt dabei direkt zu dem Abschnitt, der zum gerade benutzten Menüpunkt, Fenster oder Bedienelement passt ([Hilfe im Programm](22-Referenz-alle-Menüs-Fenster-und-Bedienelemente#hilfe-im-programm)). Kapitel 22 beschreibt jedes Bedienelement einzeln.
+
 Die Werkzeugleisten zeigen Symbole. Zeigt man mit der Maus darauf, erscheinen Name und Tastenkürzel; die
 Menüs verwenden dieselben Symbole.
 
@@ -55,6 +57,7 @@ Esc schaltet jederzeit zurück zu *Auswählen*.
 
 ![Objektleiste](images/03_objektleiste.png)
 
+<!-- hilfe: maus -->
 ### Maus und Tastatur auf der Arbeitsfläche
 
 | Aktion | Bedienung |
@@ -70,6 +73,10 @@ Esc schaltet jederzeit zurück zu *Auswählen*.
 | Löschen | Entf |
 
 Dateien können direkt aus dem Explorer bzw. Dateimanager auf die Arbeitsfläche gezogen werden.
+
+---
+
+<!-- hilfe: dateien -->
 
 ---
 ← [3. Schnellstart: das erste Werkstück](03-Schnellstart-das-erste-Werkstück) · [Übersicht](Home) · [5. Dateien öffnen, importieren und exportieren](05-Dateien-öffnen-importieren-und-exportieren) →

@@ -33,4 +33,8 @@ einzelne englische Texte korrigieren.
 (`--missing en` zeigt fehlende Übersetzungen, `--update` trägt neue Texte in alle Sprachdateien ein).
 
 ---
-← [20. Lizenz und Markenhinweis](20-Lizenz-und-Markenhinweis) · [Übersicht](Home)
+
+<!-- hilfe: referenz -->
+
+---
+← [20. Lizenz und Markenhinweis](20-Lizenz-und-Markenhinweis) · [Übersicht](Home) · [22. Referenz: alle Menüs, Fenster und Bedienelemente](22-Referenz-alle-Menüs-Fenster-und-Bedienelemente) →

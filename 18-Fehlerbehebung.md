@@ -19,4 +19,8 @@
 | Live-Kamera: Videoaufnahme schlägt fehl | Ist der Speicherort beschreibbar? Bei Start aus dem Quellcode mit einer Qt-Version vor 6.5 benötigt Linux zusätzlich die GStreamer-Plugins. |
 
 ---
+
+<!-- hilfe: speicherorte -->
+
+---
 ← [17. Tastenkürzel](17-Tastenkürzel) · [Übersicht](Home) · [19. Speicherorte und portable Version](19-Speicherorte-und-portable-Version) →

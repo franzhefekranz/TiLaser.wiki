@@ -11,4 +11,8 @@
 5. Während TiLaser verbunden ist, keinen Auftrag gleichzeitig über Touchscreen oder App starten.
 
 ---
+
+<!-- hilfe: tasten -->
+
+---
 ← [15. Rotationsachse](15-Rotationsachse) · [Übersicht](Home) · [17. Tastenkürzel](17-Tastenkürzel) →

@@ -1,5 +1,6 @@
 # 7. Zeichnen, Formen und Text
 
+<!-- hilfe: zeichenwerkzeuge -->
 ### Zeichenwerkzeuge
 
 ![Zeichenwerkzeuge](images/04_zeichenwerkzeuge.png)
@@ -15,6 +16,7 @@
 
 Neue Formen landen auf der gerade im Tab *Ebenen* gewählten Ebene. Mit **Esc** geht es zurück zum Auswahlwerkzeug.
 
+<!-- hilfe: knoten -->
 ### Knotenbearbeitung
 
 ![Knotenbearbeitung](images/08_knoten.png)
@@ -36,6 +38,7 @@ Am ausgewählten Knoten erscheinen die **Kurven-Anfasser** (Kreise).
 
 Kurven aus SVG, PDF, DXF, Schriften und den Zeichenwerkzeugen bleiben echte Bézierkurven mit wenigen Knoten.
 
+<!-- hilfe: formen -->
 ### Formen kombinieren
 
 Menü **Formen** (mindestens zwei geschlossene Vektorobjekte auswählen):
@@ -51,6 +54,7 @@ Menü **Formen** (mindestens zwei geschlossene Vektorobjekte auswählen):
 
 ![Offset](images/24_offset.png)
 
+<!-- hilfe: text -->
 ### Text
 
 ![Text einfügen](images/21_text.png)
@@ -60,6 +64,7 @@ oder eine Datei über „…“), Größe in mm, Zeilen- und Zeichenabstand, Aus
 Text sind standardmäßig **Füllen** (Gravur) oder **Schneiden/Kontur**. Den Inhalt eines eingefügten Textes
 ändert man später per Rechtsklick → *Inhalt ändern…*.
 
+<!-- hilfe: variabler-text -->
 ### Variabler Text, QR-Code und Barcode
 
 Texte und Code-Inhalte dürfen **Platzhalter** enthalten, die vor jedem Auftrag eingesetzt werden:
@@ -81,6 +86,7 @@ ASCII 32–126) als Gravur auf einer Füll-Ebene. Der Inhalt darf Platzhalter en
 `https://example.com/teil/{nr:05}`. Für zuverlässiges Scannen einen kleinen Zeilenabstand (höchstens ein Viertel
 der Modulbreite) und einen hellen Rand um den Code lassen und vor einer Serie mit dem Handy testen.
 
+<!-- hilfe: text-auf-pfad -->
 ### Text auf Pfad
 
 ![Text auf Pfad](images/22_text_auf_pfad.png)
@@ -89,6 +95,7 @@ Kontur auswählen (Kreis, Bogen, Wellenlinie …) → *Werkzeuge → Text auf Pf
 Bei geschlossenen Konturen steht der Text außen und ist oben mittig lesbar; mit **Umdrehen** innen und unten.
 *Abstand* = Abstand der Schrift von der Kontur, *Versatz* = Verschiebung entlang der Kontur.
 
+<!-- hilfe: nachzeichnen -->
 ### Bild nachzeichnen
 
 ![Bild nachzeichnen](images/25_nachzeichnen.png)
@@ -105,6 +112,7 @@ Konturen, z. B. um ein Logo zu schneiden.
 | Helligkeit / Kontrast | Bild vorher anpassen |
 | Bild behalten | Sonst wird das Bild durch die Konturen ersetzt |
 
+<!-- hilfe: box -->
 ### Box-Generator
 
 *Werkzeuge → Generatoren → Box-Generator…* (Strg+Umschalt+B) erzeugt einen Kasten mit Fingerzinken: Boden, vier
@@ -127,6 +135,7 @@ Lüftungsschlitze und Gravuren ergänzen (z. B. mit *Formen → Abziehen*). Die 
 
 Tipp: Erst eine kleine Probe-Box (z. B. 40 × 30 × 20 mm) schneiden und die Passung prüfen, dann den Kerf anpassen.
 
+<!-- hilfe: muster -->
 ### Muster in einer Fläche
 
 ![Biegescharnier, Lochmuster, Zinken, Zahnräder, Puzzle und Schablone](images/muster_generatoren.png)
@@ -157,6 +166,7 @@ ideal für Lüftungsgitter in Gehäusewänden.
 Ziegel, Wellen), *Drehung* dreht das Muster. Hahnentritt und Fischgrät sind wie beim Stoff aus kleinen
 Quadraten aufgebaut.
 
+<!-- hilfe: fingerzinken -->
 ### Fingerzinken an Kante
 
 Verbindet zwei beliebige Teile mit Fingerzinken – z. B. eine selbst gezeichnete Rückwand mit einem
@@ -178,6 +188,7 @@ Boden. So geht es:
 
 Kurven der Teile werden dabei in feine Linienzüge umgewandelt.
 
+<!-- hilfe: zahnrad-puzzle -->
 ### Zahnrad, Puzzle und Schablonen-Stege
 
 **Zahnrad** (*Werkzeuge → Generatoren*) – Stirnrad mit Evolventenverzahnung. Wichtig ist das **Modul**:
@@ -195,6 +206,10 @@ gravieren, dann das Puzzle ausschneiden.
 Platte ausgeschnitten werden: Innenteile wie im O, A, B oder 8 würden herausfallen. Text oder Form
 auswählen; TiLaser legt durch jedes Innenteil einen Steg (senkrecht oder waagerecht) der eingestellten
 Breite.
+
+---
+
+<!-- hilfe: nesting -->
 
 ---
 ← [6. Objekte bearbeiten](06-Objekte-bearbeiten) · [Übersicht](Home) · [8. Nesting – Teile automatisch anordnen](08-Nesting-Teile-automatisch-anordnen) →

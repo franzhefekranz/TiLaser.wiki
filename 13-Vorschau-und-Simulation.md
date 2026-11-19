@@ -17,4 +17,8 @@ zeigt den Laserkopf, bereits gelaserte Wege erscheinen kräftig. Die Abspielgesc
 daneben wählbar.
 
 ---
+
+<!-- hilfe: kamera -->
+
+---
 ← [12. Lasern: Rahmen, Start, Pause, Stopp, Fortsetzen](12-Lasern-Rahmen-Start-Pause-Stopp-Fortsetzen) · [Übersicht](Home) · [14. Kamera](14-Kamera) →

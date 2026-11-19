@@ -5,6 +5,7 @@ Eine Webcam über dem Bett hat in TiLaser zwei Aufgaben: Sie zeigt **live**, was
 Arbeitsfläche, damit Gravuren genau auf vorhandene Teile gesetzt werden können (Abschnitt *Ausrichten*).
 Beides nutzt dieselbe Kamera.
 
+<!-- hilfe: live-kamera -->
 ### Live-Kamera
 
 Der Tab **Kamera** in der Seitenleiste (oder *Maschine → Kamera → Live-Kamera*, Strg+Shift+K) zeigt das
@@ -34,6 +35,7 @@ Alle Einstellungen werden im Maschinenprofil gespeichert.
 Läuft das Live-Bild, verwenden *Kamera ausrichten* und *Kamerabild aktualisieren* direkt das aktuelle Bild,
 statt die Kamera ein zweites Mal zu öffnen.
 
+<!-- hilfe: flammenwaechter -->
 ### Flammenwächter
 
 Der Flammenwächter wertet während eines Auftrags das Live-Bild aus und schlägt Alarm, wenn irgendwo eine
@@ -71,6 +73,7 @@ läuft dann trotzdem.
 Tipp zum Einstellen: Einen typischen Auftrag mit *Erkannte Stellen rot zeigen* beobachten. Erscheinen dabei
 schon rote Stellen, die Empfindlichkeit senken oder die Zeit erhöhen.
 
+<!-- hilfe: kamera-ausrichten -->
 ### Ausrichten
 
 1. *Maschine → Kamera → Kamera wählen*: USB-Kamera oder **„Bild aus Datei“** (z. B. ein Handyfoto, das immer
@@ -87,6 +90,10 @@ schon rote Stellen, die Empfindlichkeit senken oder die Zeit erhöhen.
    *Kamerabild anzeigen* blendet es ein oder aus.
 
 Wird die Kamera bewegt, muss sie neu ausgerichtet werden.
+
+---
+
+<!-- hilfe: rotation -->
 
 ---
 ← [13. Vorschau und Simulation](13-Vorschau-und-Simulation) · [Übersicht](Home) · [15. Rotationsachse](15-Rotationsachse) →

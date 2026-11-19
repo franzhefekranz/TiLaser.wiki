@@ -23,6 +23,7 @@ werden dabei doppelt gelasert. Position, Vorschub, Leistung und Air Assist werde
 ---
 
 
+<!-- hilfe: weboberflaeche -->
 ### Weboberfläche (Handy, Tablet, PC)
 
 Unter *Maschine → Weboberfläche…* lässt sich TiLaser über den Browser eines anderen Geräts im selben Netz
@@ -52,6 +53,7 @@ links und die Bedienung rechts; dort gilt außerdem **Leertaste** = Pause/Fortse
 > Firewall beim ersten Start, ob TiLaser im privaten Netz erreichbar sein darf – das mit *Zulassen*
 > bestätigen. Auch mit Weboberfläche gilt: den Laser nie unbeaufsichtigt lassen.
 
+<!-- hilfe: auftragsprotokoll -->
 ### Auftragsprotokoll
 
 *Maschine → Auftragsprotokoll…* zeigt alle Aufträge: Start, Dauer, Ergebnis (fertig, gestoppt, Alarm …),
@@ -69,6 +71,8 @@ Das Protokoll ist die Datei `auftraege.csv` im Einstellungsordner (siehe Kapitel
 getrennt, so dass Excel und LibreOffice sie direkt öffnen. *Als CSV speichern…* legt eine Kopie ab,
 *Protokoll leeren…* löscht alle Einträge. Rahmenfahrten werden nicht protokolliert; das Protokollieren
 lässt sich im selben Dialog ausschalten.
+
+<!-- hilfe: vorschau -->
 
 ---
 ← [11. Maschine einrichten und verbinden](11-Maschine-einrichten-und-verbinden) · [Übersicht](Home) · [13. Vorschau und Simulation](13-Vorschau-und-Simulation) →

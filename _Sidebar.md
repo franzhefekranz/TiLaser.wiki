@@ -21,3 +21,4 @@
 19. [Speicherorte und portable Version](19-Speicherorte-und-portable-Version)
 20. [Lizenz und Markenhinweis](20-Lizenz-und-Markenhinweis)
 21. [Sprache und Übersetzungen](21-Sprache-und-Übersetzungen)
+22. [Referenz: alle Menüs, Fenster und Bedienelemente](22-Referenz-alle-Menüs-Fenster-und-Bedienelemente)

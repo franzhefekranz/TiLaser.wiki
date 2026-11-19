@@ -46,4 +46,8 @@ Umrisse aus einzelnen Linien (z. B. DXF-Zeichnungen) werden als geschlossene Tei
 Linienenden berühren.
 
 ---
+
+<!-- hilfe: ebenen -->
+
+---
 ← [7. Zeichnen, Formen und Text](07-Zeichnen-Formen-und-Text) · [Übersicht](Home) · [9. Ebenen und Laserparameter](09-Ebenen-und-Laserparameter) →

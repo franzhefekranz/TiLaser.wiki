@@ -24,4 +24,8 @@ Im Knotenmodus: Entf, C, L, S, B, A (siehe [Knotenbearbeitung](07-Zeichnen-Forme
 Tastenkürzel bekommen.
 
 ---
+
+<!-- hilfe: fehler -->
+
+---
 ← [16. Einrichtung AlgoLaser DIY KIT MK2 (20 W)](16-Einrichtung-AlgoLaser-DIY-KIT-MK2-20-W) · [Übersicht](Home) · [18. Fehlerbehebung](18-Fehlerbehebung) →

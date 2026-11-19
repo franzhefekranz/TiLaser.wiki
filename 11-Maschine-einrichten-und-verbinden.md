@@ -1,5 +1,6 @@
 # 11. Maschine einrichten und verbinden
 
+<!-- hilfe: maschineneinstellungen -->
 ### Maschineneinstellungen
 
 ![Maschineneinstellungen](images/20_maschine.png)
@@ -24,6 +25,7 @@
 | Air Assist an/aus | Standard M8/M9 |
 | G-Code Anfang/Ende | Wird jedem Auftrag voran- bzw. nachgestellt |
 
+<!-- hilfe: verbindung -->
 ### Verbindung
 
 ![Verbindung](images/12_verbindung.png)
@@ -52,6 +54,7 @@ Im Tab *Verbindung* liegen außerdem:
 | Nullpunkt hier | `G10 L20 P1 X0 Y0` | `G92 X0 Y0` |
 | Zu 0/0 fahren | `G0 X0 Y0` | `G0 X0 Y0` |
 
+<!-- hilfe: bewegen -->
 ### Bewegen
 
 ![Bewegen](images/13_bewegen.png)
@@ -67,6 +70,7 @@ Im Tab *Verbindung* liegen außerdem:
   *Bearbeiten…* (auch *Maschine → Makros bearbeiten…*) legt Makros an: Name, G-Code (mehrere Zeilen möglich)
   und ein Tastenkürzel, das im ganzen Fenster gilt. Während ein Auftrag läuft, sind Makros gesperrt.
 
+<!-- hilfe: konsole -->
 ### Konsole
 
 ![Konsole](images/14_konsole.png)
@@ -74,13 +78,18 @@ Im Tab *Verbindung* liegen außerdem:
 Zeigt alle Meldungen der Steuerung (`<<`) und gesendeten Befehle (`>>`). Unten können eigene Befehle
 eingegeben werden, z. B. `$$` (GRBL-Einstellungen anzeigen), `$I` (Version) oder `?` (Status).
 
+<!-- hilfe: grbl -->
 ### GRBL-Einstellungen
 
-*Maschine → GRBL-Einstellungen ($$)…* liest alle Einstellungen der Steuerung und zeigt sie mit deutscher
+*Maschine → GRBL-Einstellungen (\$\$)…* liest alle Einstellungen der Steuerung und zeigt sie mit deutscher
 Bedeutung, z. B. `$30` maximaler S-Wert, `$32` Lasermodus, `$110/$111` Höchstgeschwindigkeit,
 `$120/$121` Beschleunigung, `$130/$131` Verfahrweg. Werte in der Spalte *Wert* ändern und
 *Geänderte schreiben* drücken; TiLaser zeigt die Änderungen vorher noch einmal an und liest danach zur
 Kontrolle neu. *Exportieren…* sichert alle Werte als Textdatei – das sollte man vor jeder Änderung tun.
+
+---
+
+<!-- hilfe: lasern -->
 
 ---
 ← [10. Material-Presets und Materialtest](10-Material-Presets-und-Materialtest) · [Übersicht](Home) · [12. Lasern: Rahmen, Start, Pause, Stopp, Fortsetzen](12-Lasern-Rahmen-Start-Pause-Stopp-Fortsetzen) →

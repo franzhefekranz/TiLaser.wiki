@@ -30,5 +30,6 @@ vom ersten Start bis zum fertigen Werkstück.
 - [19. Speicherorte und portable Version](19-Speicherorte-und-portable-Version)
 - [20. Lizenz und Markenhinweis](20-Lizenz-und-Markenhinweis)
 - [21. Sprache und Übersetzungen](21-Sprache-und-Übersetzungen)
+- [22. Referenz: alle Menüs, Fenster und Bedienelemente](22-Referenz-alle-Menüs-Fenster-und-Bedienelemente)
 
 Die Anleitung gibt es auch als [PDF](https://github.com/franzhefekranz/TiLaser/raw/main/docs/TiLaser-Bedienungsanleitung.pdf) und im Repository unter [docs/Bedienungsanleitung.md](https://github.com/franzhefekranz/TiLaser/blob/main/docs/Bedienungsanleitung.md).

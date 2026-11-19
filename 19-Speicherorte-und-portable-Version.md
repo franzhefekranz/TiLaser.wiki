@@ -9,5 +9,7 @@
 | Eigener Ordner | Umgebungsvariable `TILASER_HOME` |
 | Projekte | Beliebig, Dateiendung `.tlp` |
 
+<!-- hilfe: lizenz -->
+
 ---
 ← [18. Fehlerbehebung](18-Fehlerbehebung) · [Übersicht](Home) · [20. Lizenz und Markenhinweis](20-Lizenz-und-Markenhinweis) →

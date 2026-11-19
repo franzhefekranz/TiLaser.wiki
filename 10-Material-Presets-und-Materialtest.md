@@ -1,5 +1,6 @@
 # 10. Material-Presets und Materialtest
 
+<!-- hilfe: presets -->
 ### Presets
 
 Im Tab *Ebenen* unter **Material-Presets**:
@@ -11,6 +12,7 @@ Im Tab *Ebenen* unter **Material-Presets**:
 
 Der Tooltip eines Presets zeigt Material und Herkunft der Werte. Eigene Presets bleiben bei Updates erhalten.
 
+<!-- hilfe: materialtest -->
 ### Materialtest
 
 ![Materialtest](images/26_materialtest.png)
@@ -30,6 +32,7 @@ Der Tooltip eines Presets zeigt Material und Herkunft der Werte. Eigene Presets 
 Schaltflächen: **Vorschau** (Werkzeugweg auf der Arbeitsfläche), **Exportieren…** (G-Code-Datei) und
 **An Laser senden**.
 
+<!-- hilfe: fokustest -->
 ### Fokustest
 
 *Werkzeuge → Fokustest…* findet den besten Abstand zwischen Laser und Material:
@@ -41,6 +44,7 @@ Schaltflächen: **Vorschau** (Werkzeugweg auf der Arbeitsfläche), **Exportieren
 - **Mit Z-Achse:** mehrere beschriftete Linien, jede mit einem anderen Z-Versatz (z. B. −2 bis +2 mm). Die
   schärfste Linie zeigt den besten Versatz.
 
+<!-- hilfe: zeilenabstandstest -->
 ### Zeilenabstandstest
 
 *Werkzeuge → Zeilenabstandstest…* graviert gefüllte Quadrate mit steigendem Zeilenabstand (z. B. 0,05–0,30 mm)
@@ -49,6 +53,10 @@ ist der passende Zeilenabstand für dieses Material und diesen Fokus – kleiner
 
 Beide Tests bieten wie der Materialtest **Vorschau**, **Exportieren…** und **An Laser senden**, zusätzlich
 **Ins Projekt** (Test als normale Objekte einfügen, z. B. um ihn zu verschieben).
+
+---
+
+<!-- hilfe: maschine -->
 
 ---
 ← [9. Ebenen und Laserparameter](09-Ebenen-und-Laserparameter) · [Übersicht](Home) · [11. Maschine einrichten und verbinden](11-Maschine-einrichten-und-verbinden) →

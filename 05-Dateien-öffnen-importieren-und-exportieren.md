@@ -1,5 +1,6 @@
 # 5. Dateien öffnen, importieren und exportieren
 
+<!-- hilfe: projekte -->
 ### Projekte
 
 *Datei → Projekt speichern* (Strg+S) legt eine `.tlp`-Datei an. Sie enthält alle Objekte, Ebenen mit
@@ -7,6 +8,7 @@ Parametern und eingebettete Bilder. Kurven bleiben als echte Kurven gespeichert.
 *Datei → Auswahl als Projekt speichern…* (auch im Rechtsklick-Menü) speichert nur die ausgewählten Objekte
 mit ihren Ebenen als eigene `.tlp`-Datei, in derselben Lage.
 
+<!-- hilfe: lightburn -->
 ### LightBurn-Projekte
 
 TiLaser liest und schreibt LightBurn-Dateien (`.lbrn2`, lesend auch das ältere `.lbrn`).
@@ -26,6 +28,7 @@ TiLaser liest und schreibt LightBurn-Dateien (`.lbrn2`, lesend auch das ältere 
 Beim Speichern erhält jede Ebene die LightBurn-Farbe, die ihrer Farbe am nächsten kommt; mehr als 30 Ebenen
 passen nicht. Unterebenen (außer *Füllen + Schneiden*) gehen in LightBurn verloren.
 
+<!-- hilfe: import -->
 ### Import
 
 | Format | Hinweise |
@@ -38,6 +41,7 @@ passen nicht. Unterebenen (außer *Füllen + Schneiden*) gehen in LightBurn verl
 
 Liegt ein importiertes Objekt außerhalb des Arbeitsbereichs, wird es in die Mitte gesetzt.
 
+<!-- hilfe: export -->
 ### Export
 
 | Menüpunkt | Ergebnis |
@@ -47,6 +51,10 @@ Liegt ein importiertes Objekt außerhalb des Arbeitsbereichs, wird es in die Mit
 | *Datei → Als DXF exportieren* | Konturen als LWPOLYLINE, je Ebene ein DXF-Layer (ohne Bilder) |
 | *Datei → Als LightBurn-Datei speichern* | `.lbrn2` mit Ebenen und Parametern, Kurven und Bildern (siehe *LightBurn-Projekte*) |
 | *Ansicht → G-Code anzeigen* | Zeigt den erzeugten G-Code |
+
+---
+
+<!-- hilfe: objekte -->
 
 ---
 ← [4. Die Oberfläche](04-Die-Oberfläche) · [Übersicht](Home) · [6. Objekte bearbeiten](06-Objekte-bearbeiten) →

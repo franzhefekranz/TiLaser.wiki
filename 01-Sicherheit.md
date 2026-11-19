@@ -15,4 +15,8 @@ schädigen und Brände auslösen.
   TiLaser warnt beim Verbinden, wenn das nicht der Fall ist.
 
 ---
+
+<!-- hilfe: installation -->
+
+---
 [Übersicht](Home) · [2. Installation](02-Installation) →

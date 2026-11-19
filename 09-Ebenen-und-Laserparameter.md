@@ -14,6 +14,7 @@ markiert Farben, die schon eine andere Ebene benutzt; der Tooltip nennt Nummer, 
 werden die Farben der Datei auf die nächstliegende der 32 Farben abgebildet – reine Grundfarben (z. B.
 Rot `#ff0000`, Blau `#0000ff`) auf die gleichnamige. Sehr ähnliche Farben landen dadurch auf derselben Ebene.
 
+<!-- hilfe: modi -->
 ### Modi
 
 | Modus | Wirkung |
@@ -23,6 +24,7 @@ Rot `#ff0000`, Blau `#0000ff`) auf die gleichnamige. Sehr ähnliche Farben lande
 | **Offset-Füllung (Konturen)** | Geschlossene Flächen werden mit Konturlinien im Zeilenabstand von außen nach innen gefüllt – weniger Hin-und-Her als Schraffur, gut für Schriften und schmale Formen |
 | **Rasterbild** | Bilder werden pixelweise graviert |
 
+<!-- hilfe: parameter -->
 ### Parameter
 
 | Parameter | Modi | Beschreibung |
@@ -49,17 +51,23 @@ Rot `#ff0000`, Blau `#0000ff`) auf die gleichnamige. Sehr ähnliche Farben lande
 
 Die Vorschau eines Bildes auf der Arbeitsfläche zeigt bereits das Ergebnis des gewählten Bildmodus.
 
+<!-- hilfe: unterebenen -->
 ### Unterebenen
 
 Mit **+** neben *Arbeitsgang* erhält eine Ebene weitere Arbeitsgänge auf **derselben Geometrie**, jeweils mit
 eigenen Parametern – z. B. erst die Fläche gravieren, dann die Kontur ausschneiden. Über die Auswahl
 *Arbeitsgang* wird zwischen Haupt- und Unterebenen gewechselt; **−** entfernt die gewählte Unterebene.
 
+<!-- hilfe: kerf -->
 ### Kerf ermitteln
 
 1. Ein Quadrat von genau 20 × 20 mm zeichnen und mit Kerf 0 ausschneiden.
 2. Das Teil mit dem Messschieber messen, z. B. 19,82 mm.
 3. Kerf = 20 − 19,82 = **0,18 mm** in die Schneid-Ebene eintragen.
+
+---
+
+<!-- hilfe: presets-kapitel -->
 
 ---
 ← [8. Nesting – Teile automatisch anordnen](08-Nesting-Teile-automatisch-anordnen) · [Übersicht](Home) · [10. Material-Presets und Materialtest](10-Material-Presets-und-Materialtest) →

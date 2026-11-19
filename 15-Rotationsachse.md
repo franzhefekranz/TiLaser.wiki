@@ -10,4 +10,8 @@ Für zylindrische Werkstücke mit einer **Rollen-Rotationsachse**, die anstelle 
 3. Nach dem Lasern die Rotationsachse wieder ausschalten.
 
 ---
+
+<!-- hilfe: algolaser -->
+
+---
 ← [14. Kamera](14-Kamera) · [Übersicht](Home) · [16. Einrichtung AlgoLaser DIY KIT MK2 (20 W)](16-Einrichtung-AlgoLaser-DIY-KIT-MK2-20-W) →

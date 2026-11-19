@@ -1,5 +1,6 @@
 # 6. Objekte bearbeiten
 
+<!-- hilfe: auswahl -->
 ### Auswahl, Anfasser und Objektleiste
 
 ![Auswahl mit Anfassern](images/07_auswahl_anfasser.png)
@@ -12,6 +13,7 @@ Um die Auswahl erscheint ein gestrichelter Rahmen mit Anfassern:
 In der **Objektleiste** lassen sich Werte exakt eingeben: X/Y (Mittelpunkt), Breite, Höhe (proportional),
 Skalierung in %, Drehung, Spiegeln und die Ebene.
 
+<!-- hilfe: rueckgaengig -->
 ### Rückgängig, Kopieren, Einfügen
 
 | Funktion | Kürzel |
@@ -23,6 +25,7 @@ Skalierung in %, Drehung, Spiegeln und die Ebene.
 
 Im Menü *Bearbeiten* steht jeweils, was rückgängig gemacht wird. Es werden bis zu 60 Schritte gespeichert.
 
+<!-- hilfe: anordnen -->
 ### Anordnen
 
 Menü **Anordnen**:
@@ -47,6 +50,7 @@ Die Ebenen-Reihenfolge gilt in beiden Fällen weiterhin zuerst.
 Objektecke auf das Raster ein. Rastermaß unter *Ansicht → Rastermaß* (0,5 / 1 / 5 / 10 mm).
 Beim Zeichnen rasten auch die Punkte ein.
 
+<!-- hilfe: array -->
 ### Array
 
 ![Array](images/23_array.png)
@@ -56,6 +60,7 @@ Beim Zeichnen rasten auch die Punkte ein.
 - **Kreis:** Anzahl (inklusive Original), Mittelpunkt, Gesamtwinkel (360° = voller Kreis) und ob die Kopien
   mitgedreht werden.
 
+<!-- hilfe: gruppieren -->
 ### Gruppieren und Ebene zuweisen
 
 ![Kontextmenü](images/09_kontextmenue.png)
@@ -66,6 +71,10 @@ Beim Zeichnen rasten auch die Punkte ein.
   in einzelne Konturen.
 - **Ebene zuweisen** (Rechtsklick oder *Bearbeiten*): ordnet die Auswahl einer anderen Ebene zu – auch einer
   **neuen Ebene** mit frei wählbarer Farbe. So lassen sich einzelne Teile z. B. gravieren statt schneiden.
+
+---
+
+<!-- hilfe: zeichnen -->
 
 ---
 ← [5. Dateien öffnen, importieren und exportieren](05-Dateien-öffnen-importieren-und-exportieren) · [Übersicht](Home) · [7. Zeichnen, Formen und Text](07-Zeichnen-Formen-und-Text) →

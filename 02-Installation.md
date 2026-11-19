@@ -44,4 +44,8 @@ Die Sprache der Oberfläche stellt man unter *Ansicht → Sprache / Language* ei
 Systemen, sonst Englisch). An English manual is available: [Manual_en.md](Manual_en.md).
 
 ---
+
+<!-- hilfe: schnellstart -->
+
+---
 ← [1. Sicherheit](01-Sicherheit) · [Übersicht](Home) · [3. Schnellstart: das erste Werkstück](03-Schnellstart-das-erste-Werkstück) →
