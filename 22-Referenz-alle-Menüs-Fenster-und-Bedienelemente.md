@@ -208,6 +208,7 @@ Schieberegler (Simulation: Zeitpunkt im Auftrag) und die Abspielgeschwindigkeit.
 | Leistung max, Leistung min | Laserleistung in %; *min* nur im Graustufen-Bildmodus |
 | Geschwindigkeit, Durchgänge | mm/min und Anzahl der Wiederholungen |
 | Zeilenabstand, Winkel, Kreuzschraffur | Abstand und Richtung der Füll-/Bildzeilen; zweite Schraffur um 90° gedreht |
+| Überlappende Objekte vereinigen | Füllen: überlappende Objekte als eine Fläche statt mit ausgesparter Überlappung |
 | Bildmodus, Schwellwert, Invertieren | Rasterbild: Floyd-Steinberg, Jarvis, Stucki, Atkinson, Schwellwert, Graustufen |
 | Overscan | Anlaufweg vor/nach jeder Bildzeile |
 | Bidirektional | Hin und her gravieren |
