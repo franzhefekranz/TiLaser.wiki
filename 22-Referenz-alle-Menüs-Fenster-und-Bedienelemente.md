@@ -90,7 +90,9 @@ Die Schnittreihenfolge wirkt, wenn in den Maschineneinstellungen *Objekt für Ob
 | Menüpunkt | Taste | Funktion |
 |---|---|---|
 | Bild nachzeichnen… | Alt+T | Bild in Vektorkonturen umwandeln ([Bild nachzeichnen](07-Zeichnen-Formen-und-Text#bild-nachzeichnen)) |
-| Materialtest… | | Testraster Leistung × Geschwindigkeit ([Materialtest](10-Material-Presets-und-Materialtest#materialtest)) |
+| Lasertests → Materialtest… | | Testraster Leistung × Geschwindigkeit ([Materialtest](10-Material-Presets-und-Materialtest#materialtest)) |
+| Lasertests → Fokustest… | | Besten Fokusabstand finden ([Fokustest](10-Material-Presets-und-Materialtest#fokustest)) |
+| Lasertests → Zeilenabstandstest… | | Besten Zeilenabstand finden ([Zeilenabstandstest](10-Material-Presets-und-Materialtest#zeilenabstandstest)) |
 | Text auf Pfad… | | Text entlang einer Kontur ([Text auf Pfad](07-Zeichnen-Formen-und-Text#text-auf-pfad)) |
 | QR-Code / Barcode einfügen… | Strg+Umschalt+Q | QR-Code oder Code 128 als Gravur ([Variabler Text, QR-Code und Barcode](07-Zeichnen-Formen-und-Text#variabler-text-qr-code-und-barcode)) |
 | Variable Texte… | | Startnummer und CSV-Datei für Platzhalter |
@@ -108,8 +110,6 @@ Die Schnittreihenfolge wirkt, wenn in den Maschineneinstellungen *Objekt für Ob
 | Knöchelscharnier an Kante… | | Scharnier zwischen zwei Boxteilen: Knöchel mit Fingerzinken, Schlitze, Stift ([Knöchelscharnier an Kante](07-Zeichnen-Formen-und-Text#knöchelscharnier-an-kante)) |
 | Teile nummerieren… | | Teile durchnummerieren und Nummer eingravieren, gleiche Teile gleiche Nummer ([Teile nummerieren](07-Zeichnen-Formen-und-Text#teile-nummerieren)) |
 | Schablonen-Stege… | | Stege für Innenteile von Buchstaben |
-| Fokustest… | | Besten Fokusabstand finden ([Fokustest](10-Material-Presets-und-Materialtest#fokustest)) |
-| Zeilenabstandstest… | | Besten Zeilenabstand finden ([Zeilenabstandstest](10-Material-Presets-und-Materialtest#zeilenabstandstest)) |
 
 <!-- hilfe: menu-ansicht -->
 ### Menü Ansicht

@@ -17,7 +17,7 @@ Der Tooltip eines Presets zeigt Material und Herkunft der Werte. Eigene Presets 
 
 ![Materialtest](images/26_materialtest.png)
 
-*Werkzeuge → Materialtest* lasert ein beschriftetes Raster: in den **Spalten** steigt die Leistung, in den
+*Werkzeuge → Lasertests → Materialtest…* lasert ein beschriftetes Raster: in den **Spalten** steigt die Leistung, in den
 **Zeilen** die Geschwindigkeit. So findet man in einem Durchgang die passenden Werte für ein neues Material.
 
 | Einstellung | Beschreibung |
@@ -35,7 +35,7 @@ Schaltflächen: **Vorschau** (Werkzeugweg auf der Arbeitsfläche), **Exportieren
 <!-- hilfe: fokustest -->
 ### Fokustest
 
-*Werkzeuge → Fokustest…* findet den besten Abstand zwischen Laser und Material:
+*Werkzeuge → Lasertests → Fokustest…* findet den besten Abstand zwischen Laser und Material:
 
 - **Ohne Z-Achse – Rampe** (für den AlgoLaser und die meisten Diodenlaser): TiLaser lasert eine lange Linie
   mit Skala. Dafür ein Brett so schräg legen, dass ein Ende etwa 10 mm höher liegt, und auf die Mitte
@@ -47,7 +47,7 @@ Schaltflächen: **Vorschau** (Werkzeugweg auf der Arbeitsfläche), **Exportieren
 <!-- hilfe: zeilenabstandstest -->
 ### Zeilenabstandstest
 
-*Werkzeuge → Zeilenabstandstest…* graviert gefüllte Quadrate mit steigendem Zeilenabstand (z. B. 0,05–0,30 mm)
+*Werkzeuge → Lasertests → Zeilenabstandstest…* graviert gefüllte Quadrate mit steigendem Zeilenabstand (z. B. 0,05–0,30 mm)
 und schreibt den Wert darunter. Das Feld, in dem die Linien gerade zu einer gleichmäßigen Fläche verschmelzen,
 ist der passende Zeilenabstand für dieses Material und diesen Fokus – kleiner bringt nur mehr Laufzeit.
 
