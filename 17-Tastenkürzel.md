@@ -8,7 +8,7 @@
 | Strg+Shift+S | Speichern unter | | Strg+D | Duplizieren |
 | Strg+I | Importieren | | Strg+A | Alles auswählen |
 | Strg+T | Text einfügen | | Entf | Löschen |
-| Strg+E | G-Code exportieren | | Pfeiltasten | 1 mm verschieben (Shift: 10 mm) |
+| Strg+E | G-Code exportieren | | Pfeiltasten | 1 mm verschieben (Shift: 10 mm, Strg: 0,1 mm) |
 | Strg+P | Werkzeugweg-Vorschau | | Strg+G / Strg+Shift+G | Gruppieren / aufheben |
 | Strg+0 | Alles zeigen | | Strg+L / Strg+R | 90° links / rechts drehen |
 | Strg+Shift+F | Am Raster fangen | | Strg+Shift+A | Array |

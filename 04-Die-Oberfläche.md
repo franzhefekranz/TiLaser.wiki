@@ -68,7 +68,7 @@ Esc schaltet jederzeit zurück zu *Auswählen*.
 | Hoch/runter scrollen | Strg+Mausrad |
 | Kontextmenü | Rechte Maustaste **klicken** |
 | Auswählen | Klicken; mehrere mit Strg+Klick oder Rahmen aufziehen: **nach rechts** gezogen (von oben links) werden nur Objekte ausgewählt, die ganz im Rahmen liegen, **nach links** gezogen (von unten rechts) alle, die der Rahmen berührt. Mit Strg oder Shift kommt die Rahmenauswahl zur bestehenden Auswahl hinzu |
-| Verschieben | Ziehen, oder Pfeiltasten (1 mm, mit Shift 10 mm) |
+| Verschieben | Ziehen, oder Pfeiltasten (1 mm, mit Shift 10 mm, mit Strg 0,1 mm – einstellbar unter *Ansicht → Schrittweiten der Pfeiltasten…*) |
 | Alles zeigen | Strg+0 |
 | Löschen | Entf |
 

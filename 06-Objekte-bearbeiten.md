@@ -50,6 +50,13 @@ Die Ebenen-Reihenfolge gilt in beiden Fällen weiterhin zuerst.
 Objektecke auf das Raster ein. Rastermaß unter *Ansicht → Rastermaß* (0,5 / 1 / 5 / 10 mm).
 Beim Zeichnen rasten auch die Punkte ein.
 
+**An Knoten fangen:** *Ansicht → An Knoten fangen* (standardmäßig an). Ein Teil **an einem Knoten greifen**
+(Ecke oder Ankerpunkt, der Mauszeiger muss nahe daran sein) und ziehen: Kommt dieser Knoten in die Nähe eines
+Knotens eines anderen Teils, **rastet er genau darauf ein** – ein kleines oranges Quadrat zeigt den Fangpunkt.
+So legt man Teile Ecke an Ecke aneinander. Sind mehrere Teile ausgewählt, bewegen sich alle gleich mit.
+Greift man das Teil nicht an einem Knoten, gilt wie bisher das Raster (falls eingeschaltet). **Alt** gedrückt
+halten = ohne Fangen ziehen. Ganze Kanten legt man mit [Kanten aneinanderlegen](06-Objekte-bearbeiten#kanten-aneinanderlegen) an.
+
 <!-- hilfe: kanten-anlegen -->
 ### Kanten aneinanderlegen
 
