@@ -108,6 +108,8 @@ Die Schnittreihenfolge wirkt, wenn in den Maschineneinstellungen *Objekt für Ob
 | Snap-Lock an Kante… | | Federnde Rastlaschen an einem Teil, Schlitze im anderen ([Snap-Lock an Kante](07-Zeichnen-Formen-und-Text#snap-lock-an-kante)) |
 | Hammerverbindung an Kante… | | Zapfen mit mitgelasertem Keil, Zapfenlöcher im anderen Teil ([Hammerverbindung an Kante](07-Zeichnen-Formen-und-Text#hammerverbindung-an-kante)) |
 | Knöchelscharnier an Kante… | | Scharnier zwischen zwei Boxteilen: Knöchel mit Fingerzinken, Schlitze, Stift ([Knöchelscharnier an Kante](07-Zeichnen-Formen-und-Text#knöchelscharnier-an-kante)) |
+| Federverschluss an Kante… | | Schnappverschluss für einen Deckel: Zunge an einer Mäanderfeder, Aussparung mit Schulter ([Federverschluss an Kante](07-Zeichnen-Formen-und-Text#federverschluss-an-kante)) |
+| Federriegel mit Haken… | | Riegel hinter der Vorderwand, Haken durch den Deckel, Mäanderfeder ([Federriegel mit Haken](07-Zeichnen-Formen-und-Text#federriegel-mit-haken)) |
 | Teile nummerieren… | | Teile durchnummerieren und Nummer eingravieren, gleiche Teile gleiche Nummer ([Teile nummerieren](07-Zeichnen-Formen-und-Text#teile-nummerieren)) |
 | Schablonen-Stege… | | Stege für Innenteile von Buchstaben |
 
