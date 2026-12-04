@@ -121,6 +121,8 @@ Die Schnittreihenfolge wirkt, wenn in den Maschineneinstellungen *Objekt für Ob
 | Sprache / Language | | Sprache der Oberfläche wählen; *Eigene Übersetzung anlegen / bearbeiten…* legt eine Sprachdatei an ([Kapitel 21](21-Sprache-und-Übersetzungen)) |
 | Alles zeigen | Strg+0 | Zoom auf alle Objekte und das Bett |
 | Werkzeugweg-Vorschau | Strg+P | Brenn- und Leerwege anzeigen ([Kapitel 13](13-Vorschau-und-Simulation)) |
+| Gelaserte Bereiche markieren | | Während des Laserns mitzeichnen, was schon gelasert ist; Farbe nach Anzahl ([Gelaserte Bereiche](13-Vorschau-und-Simulation#gelaserte-bereiche)) |
+| Markierung gelaserter Bereiche löschen | | Markierung zurücksetzen, z. B. bei neuem Material |
 | G-Code anzeigen… | | Fenster mit dem erzeugten G-Code (sehr lange Dateien werden gekürzt angezeigt; der Export ist vollständig) |
 | Am Raster fangen | Strg+Umschalt+F | Beim Verschieben und Zeichnen am Raster einrasten |
 | Schrittweiten der Pfeiltasten… | | Wie weit die Pfeiltasten verschieben: klein (Strg), mittel, groß (Shift); wird gespeichert |
