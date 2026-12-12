@@ -99,11 +99,15 @@ Die Schnittreihenfolge wirkt, wenn in den Maschineneinstellungen *Objekt für Ob
 | Generatoren → Box-Generator… | Strg+Umschalt+B | Kasten mit Fingerzinken ([Box-Generator](07-Zeichnen-Formen-und-Text#box-generator)) |
 | Generatoren → Zahnrad… | | Evolventen-Zahnrad, optional mit Gegenrad |
 | Generatoren → Puzzle… | | Puzzle mit Rahmen |
+| Generatoren → Lineal-Skala… | | Gerade Skala mit Teilstrichen und Zahlen ([Skalen](07-Zeichnen-Formen-und-Text#lineal--und-kreis-skala)) |
+| Generatoren → Kreis-Skala… | | Kreisskala für Drehknöpfe, Winkelmesser, Gradscheiben |
 | Muster in Fläche → Biegescharnier… | | Schnittmuster zum Biegen ([Muster in einer Fläche](07-Zeichnen-Formen-und-Text#muster-in-einer-fläche)) |
 | Muster in Fläche → Lochmuster / Lüftungsgitter… | | Löcher oder Langlöcher verteilen |
 | Muster in Fläche → Gravurmuster… | | Hahnentritt, Fischgrät, Waben … als Gravur |
+| Intarsie… | | Einlegeteil und passende Aussparung mit Ausgleich der Schnittbreite ([Intarsie](07-Zeichnen-Formen-und-Text#intarsie)) |
 | Biegescharnier zwischen zwei Kanten… | | Zwei Teile über eine Biegezone aus Radius und Winkel zu einem Teil verbinden ([Biegescharnier zwischen zwei Kanten](07-Zeichnen-Formen-und-Text#biegescharnier-zwischen-zwei-kanten)) |
 | Fingerzinken an Kante… | | Zinken an der gemeinsamen Kante zweier Teile ([Fingerzinken an Kante](07-Zeichnen-Formen-und-Text#fingerzinken-an-kante)) |
+| Schwalbenschwanz an Kante… | | Trapezförmige Schwalbenschwänze an der gemeinsamen Kante zweier Teile ([Schwalbenschwanz an Kante](07-Zeichnen-Formen-und-Text#schwalbenschwanz-an-kante)) |
 | Puzzle-Verbindung an Kante… | | Puzzle-Nasen an der gemeinsamen Kante zweier Teile ([Puzzle-Verbindung an Kante](07-Zeichnen-Formen-und-Text#puzzle-verbindung-an-kante)) |
 | Snap-Lock an Kante… | | Federnde Rastlaschen an einem Teil, Schlitze im anderen ([Snap-Lock an Kante](07-Zeichnen-Formen-und-Text#snap-lock-an-kante)) |
 | Hammerverbindung an Kante… | | Zapfen mit mitgelasertem Keil, Zapfenlöcher im anderen Teil ([Hammerverbindung an Kante](07-Zeichnen-Formen-und-Text#hammerverbindung-an-kante)) |
@@ -128,6 +132,12 @@ Die Schnittreihenfolge wirkt, wenn in den Maschineneinstellungen *Objekt für Ob
 | Schrittweiten der Pfeiltasten… | | Wie weit die Pfeiltasten verschieben: klein (Strg), mittel, groß (Shift); wird gespeichert |
 | An Knoten fangen | | Den gegriffenen Knoten beim Ziehen an Knoten anderer Teile einrasten (Alt = ohne Fangen) |
 | Gummiband-Rahmen anzeigen | | Linie des Gummiband-Rahmens dauerhaft zeigen (wird nicht gelasert) |
+| Lineale | Strg+Umschalt+R | Lineale am oberen und linken Rand ein-/ausblenden ([Lineale, Hilfslinien und Messen](06-Objekte-bearbeiten#lineale-hilfslinien-und-messen)) |
+| Hilfslinien anzeigen | Strg+; | Hilfslinien ein-/ausblenden (werden nicht gelasert) |
+| An Hilfslinien fangen | | Kanten und Mitte der gezogenen Teile sowie Zeichenpunkte rasten an Hilfslinien ein |
+| Hilfslinie hinzufügen… | | Hilfslinie an einer genau eingegebenen Stelle |
+| Hilfslinien an Auswahl | | Hilfslinien an die Kanten und die Mitte der Auswahl legen |
+| Alle Hilfslinien löschen | | Entfernt alle Hilfslinien des Projekts |
 | Rastermaß | | Untermenü: Rasterweite 0,5 / 1 / 5 / 10 mm |
 
 <!-- hilfe: menu-maschine -->
